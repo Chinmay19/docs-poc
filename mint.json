@@ -8,7 +8,7 @@
   "navigation": [
     {
       "group": "",
-      "pages": ["index"]
+      "pages": ["introduction"]
     },
     {
       "group": "Tutorials",
