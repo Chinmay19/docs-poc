@@ -1,0 +1,46 @@
+{
+  "name": "Matching Master Delta Share",
+  "colors": {
+    "primary": "#0D6EFD",
+    "light": "#3D8EFF",
+    "dark": "#0A4FC4"
+  },
+  "navigation": [
+    {
+      "group": "",
+      "pages": ["index"]
+    },
+    {
+      "group": "Tutorials",
+      "pages": ["tutorials/01-onboard-first-client"]
+    },
+    {
+      "group": "How-to Guides",
+      "pages": [
+        "how-to/01-onboard-new-client",
+        "how-to/02-modify-client-config",
+        "how-to/03-deactivate-client",
+        "how-to/04-force-refresh"
+      ]
+    },
+    {
+      "group": "Reference",
+      "pages": [
+        "reference/01-client-config-schema",
+        "reference/02-id-type-reference",
+        "reference/03-dag-reference",
+        "reference/04-compliance-rules",
+        "reference/05-naming-conventions"
+      ]
+    },
+    {
+      "group": "Explanation",
+      "pages": [
+        "explanation/01-architecture",
+        "explanation/02-encoding-design",
+        "explanation/03-reconcile-logic"
+      ]
+    }
+  ],
+  "footerSocials": {}
+}
